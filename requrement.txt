@@ -5,8 +5,3 @@ pandas
 matplotlib
 seaborn
 plotly
-
-
-strem ko kise run karenge
-
-py -m streamlit run Streamlit/app.py
